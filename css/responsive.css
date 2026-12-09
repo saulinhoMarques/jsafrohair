@@ -1,0 +1,40 @@
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 900px) {
+  .brand-intro, .course-highlight, .contact-layout { grid-template-columns:1fr; }
+  .brand-intro { gap:40px; }
+  .intro-portrait { height:460px; }
+  .service-grid, .catalog, .gallery-grid { grid-template-columns:repeat(2,1fr); }
+  .info-grid { grid-template-columns:repeat(2,1fr); }
+  .mosaic { grid-template-columns:1fr 1fr; height:620px; }
+  .mosaic-large { grid-column:1/-1; }
+  .graduates-gallery { grid-template-columns:1fr 1fr; }
+  .graduate-feature { grid-column:1/-1; min-height:360px; }
+  .graduate-feature { background-size:100% 100%, auto 100%; background-position:center, right center; background-repeat:no-repeat; }
+  .graduate-card { min-height:340px; }
+  .course-layout { grid-template-columns:1fr; }
+}
+@media (max-width: 620px) {
+  .section { padding:76px 20px; }
+  .brand-intro { padding-left:20px; padding-right:20px; }
+  .intro-portrait { height:400px; }
+  .section-heading { align-items:flex-start; flex-direction:column; gap:20px; }
+  .service-grid, .catalog, .gallery-grid, .info-grid { grid-template-columns:1fr; }
+  .mosaic { grid-template-columns:1fr; height:auto; }
+  .mosaic-item, .mosaic-large { height:300px; grid-column:auto; }
+  .graduates-gallery { grid-template-columns:1fr; }
+  .graduate-feature, .graduate-card { min-height:360px; grid-column:auto; }
+  .graduate-feature { background-size:cover; background-position:center; }
+  .course-highlight { gap:40px; }
+  .course-art { height:380px; }
+  .course-mark { width:240px; height:240px; }
+  .course-list { columns:1; }
+  .cta-actions { flex-direction:column; }
+  .page-hero { min-height:310px; }
+  .page-hero h1 { font-size:52px; }
+  .lightbox-visual { width:82vw; height:60vh; }
+  .lightbox-prev { left:8px; bottom:12px; }
+  .lightbox-next { right:8px; bottom:12px; }
+}

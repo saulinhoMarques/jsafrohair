@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Agende seu atendimento ou fale com a JS Afrohair em Francisco Morato."
+    >
+    <title>Contato e agendamento | JS Afrohair</title>
+  <link rel="icon" type="image/png" href="assets/logo/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/logo/logo.png" alt="JS">
+        <span>Afrohair</span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="sobre.html">Sobre</a>
+        <a class="active" href="contato.html" aria-current="page">Contato</a>
+        <a class="nav-button" href="https://wa.me/5511947526594">Agendar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <p class="eyebrow">Fale com a JS Afrohair</p>
+          <h1>Contato e agendamento</h1>
+          <p>
+            Os atendimentos são realizados exclusivamente no salão. Consulte
+            disponibilidade e agende seu horário pelo WhatsApp.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="contact-layout">
+          <aside>
+            <p class="eyebrow">Informações</p>
+            <h2>Vamos conversar</h2>
+            <div class="contact-details">
+              <a
+                href="https://wa.me/5511947526594"
+                target="_blank"
+                rel="noopener"
+              >
+                WhatsApp: (11) 94752-6594
+              </a>
+              <a
+                href="https://www.instagram.com/js_afrohair"
+                target="_blank"
+                rel="noopener"
+              >
+                Instagram: @js_afrohair
+              </a>
+              <p>
+                <strong>Endereço</strong><br>
+                Rua Serra do Canadá, 121 — Vila Guilherme, Francisco Morato —
+                SP.
+              </p>
+              <p>
+                <strong>Horário de atendimento</strong><br>
+                Terça-feira a sábado, das 8h às 18h.
+              </p>
+              <p>
+                <strong>Atendimento exclusivamente no salão.</strong>
+              </p>
+            </div>
+          </aside>
+
+          <form class="contact-form" id="contact-form">
+            <label>
+              Nome
+              <input name="nome" autocomplete="name" required>
+            </label>
+            <label>
+              Telefone ou WhatsApp
+              <input name="telefone" autocomplete="tel" required>
+            </label>
+            <label>
+              Assunto
+              <select name="assunto" required>
+                <option value="Atendimento">Atendimento</option>
+                <option value="Curso">Curso</option>
+                <option value="Orçamento">Orçamento</option>
+                <option value="Outro assunto">Outro assunto</option>
+              </select>
+            </label>
+            <label>
+              Mensagem
+              <textarea
+                name="mensagem"
+                required
+                placeholder="Conte qual serviço ou curso você deseja consultar."
+              ></textarea>
+            </label>
+            <button class="button button-primary" type="submit">
+              Enviar pelo WhatsApp
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">Dúvidas</p>
+        <h2>Informações importantes</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              Onde são feitos os atendimentos?<span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Todos os atendimentos são realizados exclusivamente no salão,
+                na Rua Serra do Canadá, 121 — Vila Guilherme, Francisco Morato
+                — SP.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              Quais são os horários de atendimento?<span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>De terça-feira a sábado, das 8h às 18h.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              Como faço para agendar?<span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Envie uma mensagem pelo WhatsApp informando o serviço desejado
+                e consulte a disponibilidade de horários.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img class="brand-mark" src="assets/logo/logo.png" alt="JS">
+          <span>Afrohair</span>
+        </a>
+        <p>Tranças afro e formação profissional.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="cursos.html">Cursos</a>
+      </nav>
+      <div class="footer-contact">
+        <strong>Contato</strong>
+        <a href="https://wa.me/5511947526594">(11) 94752-6594</a>
+        <a href="https://www.instagram.com/js_afrohair">@js_afrohair</a>
+        <span>Francisco Morato — SP</span>
+      </div>
+      <p class="copyright">© <span id="year"></span> JS Afrohair</p>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/5511947526594"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp"
+    >
+      WA
+    </a>
+    <script src="js/script.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
